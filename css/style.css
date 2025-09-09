@@ -1,0 +1,644 @@
+:root {
+    --yasil: #54d154
+}
+
+header {
+    height: 100vh;
+    background: url('../img/headerbg.jpg')center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+nav {
+    padding: 10px 10px;
+}
+
+menu li {
+    padding: 0 10px;
+
+}
+
+
+.button {
+    background-color: var(--yasil);
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    color: white;
+    text-transform: uppercase;
+    font-size: .8em;
+}
+
+.scroll {
+    text-transform: lowercase;
+    border-radius: 15px;
+    background: rgb(211, 200, 200, 08);
+    padding: 2px 5px;
+    margin-bottom: 10px;
+}
+
+.icon {
+    background-color: rgb(132, 196, 132);
+    width: 200px;
+    height: 100px;
+    padding-top: 10px;
+    margin: auto;
+    border-radius: 20px;
+    font-size: 5em;
+    text-align: center;
+
+}
+
+#arts article {
+
+    text-align: center;
+    padding: 15px 0;
+
+
+}
+
+#arts h3 {
+    font-size: 1.2em;
+}
+
+#arts p {
+    font-size: .8em;
+}
+
+#arts h3,
+p {
+
+    color: #828181;
+    font-weight: bold;
+    font-family: "Proxima Nova";
+    text-align: center;
+
+}
+
+#btns {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0 30px 0;
+}
+
+#btns button {
+    height: 33px;
+    padding: 8px 20px;
+    border: 1px solid #2b9b2b;
+    font-size: normal 1em 'Proxima Nova';
+    color: #2b9b2b;
+
+}
+
+#btns button.active,
+#btns button:hover {
+    background-color: #2b9b2b;
+    color: #fff;
+}
+
+#btns button:first-child {
+    border-radius: 1em 0 0 1em;
+}
+
+#btns button:last-child {
+    border-radius: 0 1em 1em 0;
+}
+
+
+.learnbtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    background-color: var(--yasil);
+    color: white;
+    border-radius: 8px;
+    font-size: 1.3em;
+    margin: auto;
+    height: 20px;
+}
+
+.basliq {
+    padding-top: 20px 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+
+
+    h2 {
+        text-transform: uppercase;
+        font-weight: 300;
+        color: #6e6a6a;
+        letter-spacing: 4px;
+        font-family: "Myriad Pro";
+        font-size: 1em;
+        padding-top: 20px;
+    }
+
+    hr {
+        border: none;
+        border-top: 2px solid #9b9494;
+        width: 43px;
+
+    }
+
+    h6 {
+        font-size: .8em;
+        color: #918686;
+        font-weight: 300;
+        font-family: "Open Sans";
+        padding-bottom: 20px;
+
+
+    }
+}
+
+menu li a {
+    font: bold 1em 'Proxima Nova';
+    color: #fff;
+
+}
+
+menu li a.active {
+    border-top: 5px solid var(--yasil);
+}
+
+menu li a:hover {
+    border-top: 5px solid var(--yasil);
+}
+
+
+h1 {
+    font: bold 2em Montserrat;
+    color: #fff;
+}
+
+#search {
+    display: flex;
+}
+
+#search input,
+#search button {
+    background-color: #ffffff80;
+    border: none;
+    height: 26px;
+    outline: none;
+    font: 1em 'Myramid Pro';
+    padding: 0 1em;
+    color: #111;
+}
+
+#search button img {
+    height: 1em;
+
+}
+
+#search input {
+    border-radius: 15px 0 0 15px;
+}
+
+#search button {
+    border-radius: 0 15px 15px 0;
+    padding: 6px;
+
+}
+
+#gallery {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: auto;
+    padding: 20px 5px;
+
+    img {
+        width: 150px;
+        margin: auto;
+    }
+
+}
+
+#viewbtn {
+    padding: 50px 0;
+    text-align: center;
+
+    .button {
+
+        background: rgb(27, 73, 27);
+    }
+}
+
+
+#mrherp {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+    padding: 40px 0;
+
+    h4 {
+        color: #828181;
+        font-size: 1em;
+    }
+
+    i {
+        font-size: 2em;
+    }
+
+    h6 {
+        color: #3b3b3b;
+        padding-left: 0;
+        padding-bottom: 0;
+    }
+
+    p {
+        text-align: center;
+        margin: 0 40px;
+        padding: 10px 20px;
+    }
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+    padding: 20px 0;
+
+    img {
+        width: 200px;
+        padding-bottom: 50px;
+    }
+
+    a {
+        text-transform: initial;
+        color: #3b3b3b;
+        font-size: .8em;
+
+    }
+
+}
+
+
+
+.bgag {
+    background-color: #fff;
+}
+
+.bgyasil {
+    background-color: var(--yasil);
+}
+
+.bgboz {
+    background-color: #f1f1f1;
+}
+
+.man {
+    margin: auto;
+    text-align: center;
+    padding: 20px 20px;
+
+    img {
+        width: 150px;
+        object-position: center;
+        object-fit: cover;
+        border-radius: 50%;
+        padding: 10px;
+        height: 150px;
+    }
+
+    hr {
+        height: 10vh;
+        width: 1px;
+        border: none;
+        border: 1px solid #4b4a4a;
+        ;
+    }
+
+    h4 {
+        color: #fff;
+    }
+}
+
+
+#links {
+
+    background: #eee6e6;
+    width: 70px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+
+    border-radius: 10px;
+
+    a {
+        padding: 1px;
+        text-align: center;
+    }
+}
+
+.txtqirmizi {
+    color: rgb(194, 53, 53);
+}
+
+.txtblue {
+    color: white;
+    background: rgb(63, 63, 185);
+    border-radius: 50%;
+}
+
+.skyblue {
+    color: rgb(46, 113, 139);
+}
+
+#lastbtn {
+    background-color: #377537;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+#finito {
+    background: #333;
+    margin: auto;
+    padding: 20px;
+
+
+    h6 {
+        font-size: 1em;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+
+}
+
+.aciqca {
+    width: 80%;
+    margin: auto;
+
+    img {
+        width: 100%;
+        float: left;
+        border-radius: 5px;
+
+        object-fit: cover;
+    }
+
+    .metin {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        padding: 10px 10px;
+        margin: auto;
+
+    }
+
+    a {
+        text-transform: uppercase;
+        color: white;
+        font-size: .8em;
+        text-align: center;
+        border-radius: 5px;
+        padding: 5px;
+
+    }
+
+}
+
+#bgmandalin {
+    background-color: orangered;
+}
+
+#bgblue {
+    background-color: skyblue;
+}
+
+.bgorange {
+    background-color: orange;
+}
+
+
+.basliq form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: auto;
+    width: 80%;
+    padding-top: 30px;
+
+}
+
+.basliq input,
+textarea,
+button {
+    padding: 5px;
+    background: #444;
+    border: none;
+    border-radius: 4px;
+
+}
+
+.basliq form textarea {
+    height: 14vh;
+
+}
+
+.basliq form button {
+    background-color: #2b9b2b;
+    color: white;
+    text-transform: uppercase;
+}
+
+#opss {
+    background-color: #333;
+    opacity: .5;
+
+    h6 {
+        font-size: 1em;
+        letter-spacing: 3px;
+        color: #101010;
+        font-weight: 300;
+        font-family: "Montserrat";
+        text-transform: uppercase;
+        padding: 25px 0;
+    }
+}
+
+.media {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.media img {
+    padding: 10px 0;
+    width: 10%;
+}
+
+.madeby {
+    background-color: #111;
+    font-size: 1em;
+    color: #fff;
+    font-family: "Proxima Nova";
+    text-align: center;
+    padding: 5px;
+}
+
+@media only screen and (min-width: 768px) {
+    nav {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    menu {
+        display: flex;
+        order: -1;
+    }
+
+    h1 {
+        font-size: 3.4em;
+    }
+
+    .row {
+        display: flex;
+        flex-direction: row;
+        padding: 20px 30px;
+    }
+
+    .row p {
+        padding: 20px 20px;
+    }
+
+    .icon {
+        background-color: rgb(132, 196, 132);
+        width: 100px;
+        height: 100px;
+        border-radius: 20px;
+        font-size: 4em;
+        text-align: center;
+
+    }
+
+    article .learnbtn {
+        background-color: var(--yasil);
+        color: white;
+        border-radius: 8px;
+        font-size: 1.5em;
+        padding: 15px 5px;
+    }
+
+    #gallery {
+        display: flex;
+        padding: 0 100px;
+
+        img {
+
+            align-items: center;
+
+        }
+    }
+
+    .logos {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 40px;
+
+        img {
+            width: 500px;
+        }
+
+    }
+
+    #men {
+
+        display: flex;
+        flex-direction: row;
+        margin: auto;
+        width: 80%;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+
+
+    }
+
+    .man {
+        width: 16%;
+        padding: 40px 0;
+    }
+
+
+
+    #yekun {
+        width: 90%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+        justify-content: start;
+
+
+        .basliq {
+            width: 100%;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+    }
+
+    .aciqca {
+        .metin {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: start;
+
+            padding: 10px 0;
+
+            p {
+                padding: 0;
+                font-size: .8em;
+
+            }
+
+            a {
+                font-size: .8em;
+            }
+        }
+
+        img {
+            margin: 10px 3px;
+            width: 30%;
+            height: 40px;
+        }
+
+
+    }
+
+
+
+    .media img {
+        width: 10%;
+        margin: auto;
+        padding: 20px 0;
+
+    }
+
+}
